@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "publishedAt": "2027-01-02T14:33:25.710Z",
+  "contentHash": "9894655efb59899b28c03ad4f6d45bc315414822163c84e356e9b78274c0b11c",
+  "results": {
+    "file": "results.json",
+    "importedAt": "2027-01-02T06:27:42.037Z",
+    "bytes": 745812,
+    "sha256": "f230b5eda90eed8f8804c652af6a8efeb4265f08b02cd5736a08627fa1c58362",
+    "contentHash": "91a2df7fa6779ee3f3c86096d4bdb8ef8fb38ef279b8da4666acdf330d7d9be8",
+    "weeks": 30,
+    "live": []
+  },
+  "entries": {
+    "file": "entries.json",
+    "importedAt": "2027-01-02T06:27:41.902Z",
+    "bytes": 31089,
+    "sha256": "7962a24054477f71d38cbae014069ba69c4f3f6a70dada6526dc7ab3b64457b1",
+    "contentHash": "1020764ac9dd281c4f690bac8bcd769aa87edd87bdbb089a8c2832d20b28b588"
+  },
+  "calendar": {
+    "file": "calendar.json",
+    "importedAt": "2027-01-02T14:33:21.731Z",
+    "bytes": 35587,
+    "sha256": "b23cbade4a998908be4a8480c80a16ebd0290af16e5a30c3ac9734d07c5a1454",
+    "contentHash": "b7503bbc037ee494d22f4bfba765f0376ff0be8ca02ea53f190984e57102f912"
+  }
+}
